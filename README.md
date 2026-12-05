@@ -12,7 +12,8 @@
 🔭 Student at Fatec.</br>
  💬 Ask me about Games and Design.</br>
  ⚡ Interested in UI-UX Design, Full-Stack, Artificial Intelligence, 3D Animation</br>
- ✨ I only like perfection.</h4> 
+ ✨ I only like perfection.</br>
+ 🌐 Portfolio: <a href="https://igor-dev.cloud">igor-dev.cloud</a></h4> 
  <br>
 
 <div>
