@@ -23,6 +23,6 @@
   
 <!--- # "Verify icons availability here https://github.com/tandpfun/skill-icons" -->
 
-[![My Skills](https://skillicons.dev/icons?i=ts,nextjs,prisma,postgres,react,tailwind,figma,css,html,js,python,photoshop,unreal,blender,notion,wordpress,supabase)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,threejs,nodejs,java,spring,kotlin,python,go,rust,swift,postgres,supabase,docker,cloudflare,linux,git,figma&perline=11)](https://skillicons.dev)
 </div>
 <br>
